@@ -96,8 +96,6 @@ jupyter notebook
 
 ## Author
 
-Rafia Tasnim Oishi
+RT
 
-Final-Year Computer Science & Engineering Student
 
-Bangladesh University of Business and Technology (BUBT)
